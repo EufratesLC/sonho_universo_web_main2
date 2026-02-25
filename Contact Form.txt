@@ -1,0 +1,82 @@
+ {/* Contact Form */}
+             {/* <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-8">
+                Envie sua Mensagem
+              </h2>
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center space-x-2">
+                    <MessageSquare className="h-5 w-5 text-blue-600" />
+                    <span>Formulário de Contacto</span>
+                  </CardTitle>
+                  <CardDescription>
+                    Preencha o formulário abaixo e entraremos em contacto o mais
+                    breve possível
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <Label htmlFor="first-name">Nome</Label>
+                      <Input id="first-name" placeholder="Seu nome" />
+                    </div>
+                    <div>
+                      <Label htmlFor="last-name">Apelido</Label>
+                      <Input id="last-name" placeholder="Seu apelido" />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <Label htmlFor="email">E-mail</Label>
+                      <Input
+                        id="email"
+                        type="email"
+                        placeholder="seu@email.com"
+                      />
+                    </div>
+                    <div>
+                      <Label htmlFor="phone">Telefone</Label>
+                      <Input id="phone" placeholder="+258 XX XXX XXXX" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <Label htmlFor="subject">Assunto</Label>
+                    <select
+                      id="subject"
+                      className="w-full p-2 border border-gray-300 rounded-md"
+                    >
+                      <option value="">Selecione um assunto</option>
+                      <option value="admissions">
+                        Informações sobre Admissões
+                      </option>
+                      <option value="curriculum">
+                        Currículo e Metodologia
+                      </option>
+                      <option value="fees">Propinas e Pagamentos</option>
+                      <option value="activities">
+                        Atividades Extracurriculares
+                      </option>
+                      <option value="visit">Agendamento de Visita</option>
+                      <option value="other">Outros</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <Label htmlFor="message">Mensagem</Label>
+                    <textarea
+                      id="message"
+                      placeholder="Escreva sua mensagem aqui..."
+                      className="w-full p-3 border border-gray-300 rounded-md h-32 resize-none"
+                    />
+                  </div>
+
+                  <Button className="w-full bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800">
+                    <Send className="mr-2 h-4 w-4" />
+                    Enviar Mensagem
+                  </Button>
+                </CardContent>
+              </Card>
+            </div>
+            */}
